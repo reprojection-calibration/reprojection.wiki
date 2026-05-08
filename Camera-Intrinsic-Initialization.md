@@ -43,8 +43,10 @@ These gammas are not actually the correct values and will not allow for a succes
     <figcaption>Fig. 3 - Caption.</figcaption>
 </figure>
 
+The principled way to deal with the problem outlined above is to use multiple frames. This constrains the problem to prevent the optimization simply "running away into the distance" to lower the reprojection error. The effect of using ten randomly sampled and optimized frames using the intrinsic initialization from a single frame's gamma is shown in figure #4 using the same pinhole radtan4 model shown in figure #3. Here the ten lowest error gammas (red circles) are concentrated around the correct value of gamma for this dataset at 320 pixels.
+
 <figure>
     <img src="https://github.com/reprojection-calibration/reprojection/blob/add/mediawiki/media/radtan_robust.png" alt="Alt." />
-    <figcaption>Caption.</figcaption>
+    <figcaption>Fig. 4 - Caption.</figcaption>
 </figure>
 
