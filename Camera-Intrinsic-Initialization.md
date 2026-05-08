@@ -18,7 +18,9 @@ We use two gamma initialization algorithms,
 
 For details on each please look at the source code. There we link to some source material and have programmed the implementations in an interpretable manner (at least I think so :cowboy_hat_face:).
 
-But the basic process is that we take some geometric constraints from the known target and correspondent pixels to estimate gamma. We can estimate roughly one gamma for each row/col pair in a target. Considering that we have hundreds of extracted targets with dozens of row/col pairs the number of gammas can be quite large.
+But the basic process is that we take some geometric constraints from the known target and correspondent pixels to estimate gamma. We can estimate roughly one gamma for each row/col pair in a target. Considering that we have hundreds of extracted targets with dozens of row/col pairs the number of gammas can be quite large and we will need a way to pick the "right" one. The one which lets us start the nonlinear refinement in the "right" local optimum. 
+
+The intrinsic initialization is especially important because not only does it initialize the intrinsic parameters themselves, it is also the intrinsic calibration which will be used by the pnp/dlt algorithm to initialize the poses. Therefore getting it right is critical.
 
 <figure>
     <img src="https://github.com/reprojection-calibration/reprojection/blob/add/mediawiki/media/double_sphere_default.png" alt="Alt." />
