@@ -25,18 +25,20 @@ The intrinsic initialization is especially important because not only does it in
 ### Robust intrinsic initialization
 How do we pick the "correct" gamma from the hundreds or thousands of gammas output by our target based initialization methods (i.e. parabola line or vanishing point)? 
 
-It seems like it would be a good idea to take each gamma generated from a frame, initialize the intrinsics for the selected camera model and calculate the reprojection error for that frame. After doing that for all frames and for all gammas we select the gamma that had the lowest reprojection error. Good idea and you are on the right track.
+It seems like it would be a good idea to take each gamma generated from a frame, initialize the intrinsics for the selected camera model and calculate the reprojection error for that frame. After doing that for all frames and for all gammas we select the gamma that had the lowest reprojection error. Good idea and you are on the right track. If all the gammas are close to the true value of gamma (and therefore the focal length) this can work. 
 
-If all the gammas are close to the true value of gamma (and therefore the focal length) this can work. Looking at figure #2 we see this for an example dataset (the checked in TUM test data) for the double sphere camera model that uses the parabola line gamma initialization method. 
+Looking at figure #2 we see this for an example dataset (the checked in TUM test data) for the double sphere camera model that uses the parabola line gamma initialization method. If you look closely you see that all the lowest cost solutions on a single frame reprojection error residual basis are clustered around the correct value of about 325 pixels. You will just need to take my word for it that it is the correct value, but trust me I did my homework. 
 
 <figure>
     <img src="https://github.com/reprojection-calibration/reprojection/blob/add/mediawiki/media/double_sphere_default.png" alt="Alt." />
     <figcaption>Fig. 2 - Caption.</figcaption>
 </figure>
 
+Looking at figure #3 we see the same dataset but processed with the pinhole radtan4 camera model which uses vanishing point gamma initialization method. Here we see a big and pretty classic computer vision problem. That is the fact that for a single frame focal length and depth are indistinguishable. The result of this fact for this dataset is that the lowest residual reprojection errors (see red circles) are actually all large gamma outliers very far away from the target (see the z-axis plot - top right).
+
 <figure>
     <img src="https://github.com/reprojection-calibration/reprojection/blob/add/mediawiki/media/radtan_default.png" alt="Alt." />
-    <figcaption>Caption.</figcaption>
+    <figcaption>Fig. 3 - Caption.</figcaption>
 </figure>
 
 <figure>
