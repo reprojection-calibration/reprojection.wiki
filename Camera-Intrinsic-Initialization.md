@@ -9,6 +9,17 @@ We need to initialize all the parameters in the camera calibration optimization.
     <figcaption>A linear method gets us a solution close to the optimal solution by making simplifying assumptions. A nonlinear method can then be used to refine this initial solution to get an optimal solution.</figcaption>
 </figure>
 
+## Intrinsic Initialization
+Initializing the camera intrinsic actually just boils down to estimating the focal length. All other parts of the intrinsic calibration is just set to a heuristic known value (ex. cx=width/2). In the following description instead of referring to the focal length directly we will actually refer to "gamma" which is what we call the output of the intrinsic initialization algorithms. We do not call it focal length directly because the gamma value can be scaled before actually being assigned to the intrinsic focal length. For example the double sphere model's intrinsic initialization scales the gamma value by halving it. 
+
+We use two gamma initialization algorithms,
+1. Parabola line
+1. Vanishing point
+
+For details on each please look at the source code. There we link to some source material and have programmed the implementations in an interpretable manner (at least I think so :cowboy_hat_face:).
+
+But the basic process is that we take some geometric constraints from the known target and correspondent pixels to estimate gamma. We can estimate roughly one gamma for each row/col pair in a target. Considering that we have hundreds of extracted targets with dozens of row/col pairs the number of gammas can be quite large.
+
 <figure>
     <img src="https://github.com/reprojection-calibration/reprojection/blob/add/mediawiki/media/double_sphere_default.png" alt="Alt." />
     <figcaption>Caption.</figcaption>
