@@ -6,7 +6,7 @@ We need to initialize all the parameters in the camera calibration optimization.
 
 <figure>
     <figcaption>Fig. 1 - A linear method gets us a solution close to the optimal solution by making simplifying assumptions. A nonlinear method can then be used to refine this initial solution to get an optimal solution.</figcaption>
-    <img src="https://github.com/reprojection-calibration/reprojection/blob/add/mediawiki/media/linear_nonlinear_optimization.svg" alt="The linear-nonlinear initialize-refine process." />
+    <img src="https://github.com/reprojection-calibration/reprojection/blob/0.0.1/media/linear_nonlinear_optimization.svg"/>
 </figure>
 
 ## Intrinsic Initialization
@@ -31,7 +31,7 @@ Looking at figure #2 we see this for an example dataset (the checked in TUM test
 
 <figure>
     <figcaption>Fig. 2 - The gamma initialization strategy for the double sphere camera model. The gammas are correctly initialized around the true gamma value without many outliers resulting in a successful intrinsic initializaition.</figcaption>
-    <img src="https://github.com/reprojection-calibration/reprojection/blob/add/mediawiki/media/double_sphere_default.png" />
+    <img src="https://github.com/reprojection-calibration/reprojection/blob/0.0.1/media/double_sphere_default.png"/>
 </figure>
 
 Looking at figure #3 we see the same dataset but processed with the pinhole radtan4 camera model which uses vanishing point gamma initialization method. Here we see a big and pretty classic computer vision problem. That is the fact that for a single frame focal length and depth are indistinguishable. The result is that the lowest residual reprojection errors (see red circles) are actually all large gamma outliers very far away from the target (see the z-axis plot - top right). 
@@ -40,13 +40,13 @@ These gammas are not actually the correct values and will not allow for a succes
 
 <figure>
     <figcaption>Fig. 3 - The gamma initialization strategy for the pinhole radtan4 camera model. The gammas are incorrectly initialized around the true gamma value (due to focal length-depth ambiguity) with many outliers resulting in a failed intrinsic initialization.</figcaption>
-    <img src="https://github.com/reprojection-calibration/reprojection/blob/add/mediawiki/media/radtan_default.png" alt="Alt." />
+    <img src="https://github.com/reprojection-calibration/reprojection/blob/0.0.1/media/radtan_default.png"/>
 </figure>
 
 The principled way to deal with the problem outlined above is to use multiple frames. This constrains the problem to prevent the optimization simply "running away into the distance" to lower the reprojection error. The effect of using ten randomly sampled and optimized frames using the intrinsic initialization from a single frame's gamma is shown in figure #4 using the same pinhole radtan4 model shown in figure #3. Here the ten lowest error gammas (red circles) are concentrated around the correct value of gamma for this dataset at 320 pixels.
 
 <figure>
     <figcaption>Fig. 4 - The robust gamma initialization strategy for the pinhole radtan4 camera model. Multiple frames are used to select the optimal gamma resulting in a successful intrinsic initialization.</figcaption>
-    <img src="https://github.com/reprojection-calibration/reprojection/blob/add/mediawiki/media/radtan_robust.png" alt="Alt." />
+    <img src="https://github.com/reprojection-calibration/reprojection/blob/0.0.1/media/radtan_robust.png"/>
 </figure>
 
