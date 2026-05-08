@@ -9,3 +9,18 @@ We need to initialize all the parameters in the camera calibration optimization.
     <figcaption>A linear method gets us a solution close to the optimal solution by making simplifying assumptions. A nonlinear method can then be used to refine this initial solution to get an optimal solution.</figcaption>
 </figure>
 
+<figure>
+    <img src="https://github.com/reprojection-calibration/reprojection/blob/add/mediawiki/media/double_sphere_default.png" alt="Alt." />
+    <figcaption>Caption.</figcaption>
+</figure>
+
+<figure>
+    <img src="https://github.com/reprojection-calibration/reprojection/blob/add/mediawiki/media/radtan_default.png" alt="Alt." />
+    <figcaption>Caption.</figcaption>
+</figure>
+
+<figure>
+    <img src="https://github.com/reprojection-calibration/reprojection/blob/add/mediawiki/media/radtan_robust.png" alt="Alt." />
+    <figcaption>Caption.</figcaption>
+</figure>
+
