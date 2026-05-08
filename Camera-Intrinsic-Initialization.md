@@ -34,7 +34,9 @@ Looking at figure #2 we see this for an example dataset (the checked in TUM test
     <figcaption>Fig. 2 - Caption.</figcaption>
 </figure>
 
-Looking at figure #3 we see the same dataset but processed with the pinhole radtan4 camera model which uses vanishing point gamma initialization method. Here we see a big and pretty classic computer vision problem. That is the fact that for a single frame focal length and depth are indistinguishable. The result of this fact for this dataset is that the lowest residual reprojection errors (see red circles) are actually all large gamma outliers very far away from the target (see the z-axis plot - top right).
+Looking at figure #3 we see the same dataset but processed with the pinhole radtan4 camera model which uses vanishing point gamma initialization method. Here we see a big and pretty classic computer vision problem. That is the fact that for a single frame focal length and depth are indistinguishable. The result is that the lowest residual reprojection errors (see red circles) are actually all large gamma outliers very far away from the target (see the z-axis plot - top right). 
+
+These gammas are not actually the correct values and will not allow for a successful full system calibration optimization. So what do we do? We could be naive and just say let's average them, or take the median, or just screw the entire automatic initialization process and use the image height/width or user input. Luckily however we have a principled way to defeat the focal length-depth problem... 
 
 <figure>
     <img src="https://github.com/reprojection-calibration/reprojection/blob/add/mediawiki/media/radtan_default.png" alt="Alt." />
