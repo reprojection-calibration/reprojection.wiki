@@ -6,7 +6,7 @@ We need to initialize all the parameters in the camera calibration optimization.
 
 <figure>
     <img src="https://github.com/reprojection-calibration/reprojection/blob/add/mediawiki/media/linear_nonlinear_optimization.svg" alt="The linear-nonlinear initialize-refine process." />
-    <figcaption>A linear method gets us a solution close to the optimal solution by making simplifying assumptions. A nonlinear method can then be used to refine this initial solution to get an optimal solution.</figcaption>
+    <figcaption>Fig. 1 - A linear method gets us a solution close to the optimal solution by making simplifying assumptions. A nonlinear method can then be used to refine this initial solution to get an optimal solution.</figcaption>
 </figure>
 
 ## Intrinsic Initialization
@@ -22,9 +22,16 @@ But the basic process is that we take some geometric constraints from the known 
 
 The intrinsic initialization is especially important because not only does it initialize the intrinsic parameters themselves, it is also the intrinsic calibration which will be used by the pnp/dlt algorithm to initialize the poses. Therefore getting it right is critical.
 
+### Robust intrinsic initialization
+How do we pick the "correct" gamma from the hundreds or thousands of gammas output by our target based initialization methods (i.e. parabola line or vanishing point)? 
+
+It seems like it would be a good idea to take each gamma generated from a frame, initialize the intrinsics for the selected camera model and calculate the reprojection error for that frame. After doing that for all frames and for all gammas we select the gamma that had the lowest reprojection error. Good idea and you are on the right track.
+
+If all the gammas are close to the true value of gamma (and therefore the focal length) this can work. Looking at figure #2 we see this for an example dataset (the checked in TUM test data) for the double sphere camera model that uses the parabola line gamma initialization method. 
+
 <figure>
     <img src="https://github.com/reprojection-calibration/reprojection/blob/add/mediawiki/media/double_sphere_default.png" alt="Alt." />
-    <figcaption>Caption.</figcaption>
+    <figcaption>Fig. 2 - Caption.</figcaption>
 </figure>
 
 <figure>
