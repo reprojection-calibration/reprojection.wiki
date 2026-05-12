@@ -4,7 +4,7 @@ The integration test data comes from a TUM Kalibr Aprilgrid dataset which is not
 
 ## Acknowledgement 
 
-Thank you to David Schubert, Nikolaus Demmel, Vladyslav Usenko. for their execellent work on the [The TUM VI Benchmark for Evaluating Visual-Inertial Odometry](https://cvg.cit.tum.de/data/datasets/visual-inertial-dataset) licensed under the [Creative Commons 4.0 Attribution License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)](https://creativecommons.org/licenses/by/4.0/).
+Thank you to David Schubert, Nikolaus Demmel, Vladyslav Usenko. for their execellent work on the [The TUM VI Benchmark for Evaluating Visual-Inertial Odometry](https://cvg.cit.tum.de/data/datasets/visual-inertial-dataset) licensed under the [Creative Commons 4.0 Attribution License](https://creativecommons.org/licenses/by/4.0/)](https://creativecommons.org/licenses/by/4.0/).
 
 
 ## The problem
