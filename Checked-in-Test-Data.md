@@ -18,7 +18,7 @@ The test database already has the extracted targets in it so we just need to tri
 
 ## The implementation
 
-As of 12.05.2026 you can take a look at the `test-data-stage` to see how three different input datasets are downloaded/formatted (i.e. the images) and then a database is made for each one with a corresponding feature extraction cache key which is then written to the respective database. 
+Take a look at the `test-data-stage` to see how three different input datasets are downloaded/formatted (i.e. the images) and then a database is made for each one with a corresponding feature extraction cache key which is then written to the respective database. 
  
 ## Acknowledgement 
 
