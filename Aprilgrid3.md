@@ -13,5 +13,10 @@ The idea is well summarized in the introduction of the article [Detection of ChA
     <img src="https://github.com/reprojection-calibration/reprojection/blob/commit-cleanup/media/target_design_comparison.png"/>
 </figure>
 
-# Maintainability 
+# The original Aprilgrid 
+
+One of the many standards which Kalibr established was the use of the Aprilgrid. While it is not quantitatively different from a ChArUco board it gained prominence because it Kalibr supported it by default. 
+
+
+
 
