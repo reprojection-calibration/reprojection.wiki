@@ -1,6 +1,6 @@
 # TLDR;
 
-Kalibr used a custom checked-in unmaintained version of the april tag detector. I decided to use the official april tag repository which has a clean API and is actively maintained.
+Kalibr used a custom checked-in unmaintained version of the AprilTag detector. I decided to use the official AprilTag repository which has a clean API and is actively maintained.
 
 # Introduction
 
@@ -17,7 +17,7 @@ The idea is well summarized in the introduction of the article [Detection of ChA
 
 One of the many standards which Kalibr established was the use of the Aprilgrid. While it is not quantitatively different from a ChArUco board it gained prominence because it Kalibr supported it by default. The fact that the maintainers of Kalibr never had to update the Aprilgrid extraction in the last 12 years clearly demonstrates that it was an amazing piece of code. 
 
-For the purposes of this project however, where I focused a lot on maintainability and "good" engineering practices, I did not just want to copy and paste the detection code when I knew there was a official  maintained [official implementation](https://github.com/AprilRobotics/apriltag) of april tag detection. 
+For the purposes of this project however, where I focused a lot on maintainability and "good" engineering practices, I did not just want to copy and paste the detection code when I knew there was a official  maintained [official implementation](https://github.com/AprilRobotics/apriltag) of AprilTag detection. 
 
 However the most critical part was actually the fact that the AprilTag3 implementation supports a wider variety of layouts which enabled me to implement a Kalibr like board design without having to do any custom detector implementation.
 
@@ -37,7 +37,7 @@ Here is a compilation of all the relevant GitHub issues I could find. If someone
 
 Note that [basalt](https://gitlab.com/VladyslavUsenko/basalt) also supports the Aprilgrid as designed by Kalibr but I could not find any relevant issues on their GitLab.
 
-## From Apriltag
+## From AprilTag
 
 * [detect tags with encroaching black squares](https://github.com/AprilRobotics/apriltag/issues/141)
 * [Poor tag detecion when tags are rotated.](https://github.com/AprilRobotics/apriltag/issues/370)
