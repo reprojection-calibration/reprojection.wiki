@@ -13,3 +13,5 @@ The idea is well summarized in the introduction of the article [Detection of ChA
     <img src="https://github.com/reprojection-calibration/reprojection/blob/commit-cleanup/media/target_design_comparison.png"/>
 </figure>
 
+# Maintainability 
+
