@@ -15,7 +15,19 @@ The idea is well summarized in the introduction of the article [Detection of ChA
 
 # The original Aprilgrid 
 
-One of the many standards which Kalibr established was the use of the Aprilgrid. While it is not quantitatively different from a ChArUco board it gained prominence because it Kalibr supported it by default. 
+One of the many standards which Kalibr established was the use of the Aprilgrid. While it is not quantitatively different from a ChArUco board it gained prominence because it Kalibr supported it by default. The fact that the maintainers of Kalibr never had to update the Aprilgrid extraction in the last 12 years clearly demonstrates that it was an amazing piece of code. 
+
+For the purposes of this project however, where I focused a lot on maintainability and "good" engineering practices, I did not just want to copy and paste the detection code when I knew there was a official  maintained [official implementation](https://github.com/AprilRobotics/apriltag) of april tag detection. 
+
+However the most critical part was actually the fact that the AprilTag3 implementation supports a wider variety of layouts which enabled me to implement a Kalibr like board design without having to do any custom detector implementation.
+
+# The Aprilgrid3
+
+I do not want to bore you to death so instead I will quote the Github issue that gave me the inspiration to design the Aprilgrid3:
+
+> The switch from AprilTag 1 -> AprilTag 2 changed how the quadrilateral detection works. What the more modern detector looks for is a contiguous white region that neighbors/encloses/is enclosed by, a contiguous black region. Those extra squares are splitting the white border into multiple disconnected elements, so the tag detection will fail at a pretty fundamental level.
+
+AprilTag 3 has a solution for this problem, which I haven't seen anyone use yet. We now allow tag families which have the black border on the outside, and the white border on the inside. 
 
 
 
