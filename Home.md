@@ -1,3 +1,1 @@
-Welcome to the reprojection wiki!
-
-## Guide
+Welcome to the reprojection wiki! See all pages in the sidebar to the right ->
