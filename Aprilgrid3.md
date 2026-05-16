@@ -23,21 +23,31 @@ However the most critical part was actually the fact that the AprilTag3 implemen
 
 # The Aprilgrid3
 
-This [Github issue](https://github.com/AprilRobotics/apriltag/issues/141) and answer from Max Krogius that gave me the inspiration to design the Aprilgrid3:
+This [GitHub issue](https://github.com/AprilRobotics/apriltag/issues/141) and answer from Max Krogius that gave me the inspiration to design the Aprilgrid3:
 
 > ...What the more modern detector looks for is a contiguous white region that neighbors/encloses/is enclosed by, a contiguous black region. Those extra squares are splitting the white border into multiple disconnected elements, so the tag detection will fail at a pretty fundamental level.
 
 > AprilTag 3 has a solution for this problem, which I haven't seen anyone use yet. We now allow tag families which have the black border on the outside, and the white border on the inside...
 
-In short, the version of AprilTag used when Kalibr was written required a continuous black->white border transition (as viewed from tag center). That meant that the Kalibr crew had to do some magic and build their own implementation. The new version of AprilTag, AprilTag3 still required a continuous black-white border transition, but does not require that it be (1) on the outside or (2) black->white or what->black. 
+In short, the version of AprilTag used when Kalibr was written required a continuous black->white border transition (as viewed from tag center). That meant that the Kalibr crew had to do some magic and build their own implementation. The new version of AprilTag, AprilTag3 still requires a continuous black-white border transition, but does not require that it be (1) on the outside or (2) black->white or what->black. 
 
-# Related Github issues
+# Related GitHub issues
 
-Here is a compilation of all the relevant Github issues I could find. If someone wants to write a history of the Aprilboard one day, or just understand it better, you should start here :)
+Here is a compilation of all the relevant GitHub issues I could find. If someone wants to write a history of the Aprilboard one day, or just understand it better, you should start here. If there is anyone who has more context or understanding of the history and who deserves credit for what please open an issue!
+
+## From Apriltag
+
+* [detect tags with encroaching black squares](https://github.com/AprilRobotics/apriltag/issues/141)
+* [Poor tag detecion when tags are rotated.](https://github.com/AprilRobotics/apriltag/issues/370)
+* [Can't set black_border ?](https://github.com/AprilRobotics/apriltag/issues/45)
+* [No quad detection after seemingly good cluster detection](https://github.com/AprilRobotics/apriltag/issues/190)
 
 ## From Kalibr
 
 * [how to set the border 1 bit for apriltag 3 detection](https://github.com/ethz-asl/kalibr/issues/639)
+* [How does Kalibr detect apriltags on fisheye images?](https://github.com/ethz-asl/kalibr/issues/258)
+
+
 
 
 
