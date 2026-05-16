@@ -29,6 +29,8 @@ This [Github issue](https://github.com/AprilRobotics/apriltag/issues/141) and an
 
 > AprilTag 3 has a solution for this problem, which I haven't seen anyone use yet. We now allow tag families which have the black border on the outside, and the white border on the inside...
 
+In short, the version of AprilTag used when Kalibr was written required a continuous black->white border transition (as viewed from tag center). That meant that the Kalibr crew had to do some magic and build their own implementation. The new version of AprilTag, AprilTag3 still required a continuous black-white border transition, but does not require that it be (1) on the outside or (2) black->white or what->black. 
+
 # Related Github issues
 
 ## From Kalibr
