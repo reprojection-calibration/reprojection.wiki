@@ -10,7 +10,7 @@ The idea is well summarized in the introduction of the article [Detection of ChA
 
 <figure>
     <figcaption>Fig. 1 - Checkerboard and aprilgrid target detectors all detect corner points (green dots) that are then refined by the cv::cornerSubPix() function.</figcaption>
-    <img src="https://github.com/reprojection-calibration/reprojection/blob/commit-cleanup/media/target_design_comparison.png"/>
+    <img src="https://github.com/reprojection-calibration/reprojection/blob/0.0.2/media/target_design_comparison.png"/>
 </figure>
 
 ## The original Aprilgrid 
