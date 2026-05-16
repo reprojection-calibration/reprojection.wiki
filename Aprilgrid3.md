@@ -23,13 +23,18 @@ However the most critical part was actually the fact that the AprilTag3 implemen
 
 # The Aprilgrid3
 
-I do not want to bore you to death so instead I will quote the Github issue that gave me the inspiration to design the Aprilgrid3:
+This [Github issue](https://github.com/AprilRobotics/apriltag/issues/141) and answer from Max Krogius that gave me the inspiration to design the Aprilgrid3:
 
 > ...What the more modern detector looks for is a contiguous white region that neighbors/encloses/is enclosed by, a contiguous black region. Those extra squares are splitting the white border into multiple disconnected elements, so the tag detection will fail at a pretty fundamental level.
 
 > AprilTag 3 has a solution for this problem, which I haven't seen anyone use yet. We now allow tag families which have the black border on the outside, and the white border on the inside...
 
-You can find the full issue and quote [here](https://github.com/AprilRobotics/apriltag/issues/141).
+# Related Github issues
+
+## From Kalibr
+
+* [how to set the border 1 bit for apriltag 3 detection](https://github.com/ethz-asl/kalibr/issues/639)
+
 
 
 
