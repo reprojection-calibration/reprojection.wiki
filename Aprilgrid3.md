@@ -33,6 +33,8 @@ In short, the version of AprilTag used when Kalibr was written required a contin
 
 # Related Github issues
 
+Here is a compilation of all the relevant Github issues I could find. If someone wants to write a history of the Aprilboard one day, or just understand it better, you should start here :)
+
 ## From Kalibr
 
 * [how to set the border 1 bit for apriltag 3 detection](https://github.com/ethz-asl/kalibr/issues/639)
