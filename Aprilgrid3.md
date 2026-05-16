@@ -35,6 +35,8 @@ In short, the version of AprilTag used when Kalibr was written required a contin
 
 Here is a compilation of all the relevant GitHub issues I could find. If someone wants to write a history of the Aprilboard one day, or just understand it better, you should start here. If there is anyone who has more context or understanding of the history and who deserves credit for what please open an issue!
 
+Note that [basalt](https://gitlab.com/VladyslavUsenko/basalt) also supports the Aprilgrid as designed by Kalibr but I could not find any relevant issues on their GitLab.
+
 ## From Apriltag
 
 * [detect tags with encroaching black squares](https://github.com/AprilRobotics/apriltag/issues/141)
