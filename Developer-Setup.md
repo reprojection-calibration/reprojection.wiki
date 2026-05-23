@@ -17,7 +17,7 @@ That should be all you need to do. The "CMake" and "Debugger" fields should auto
 
 ### CMake Profile
 
-In the "CMake" add a profile or edit the default one. 
+In the "CMake" menu add a profile or edit the default one. 
 
 * Set "Toolchain" to the name of the toolchain you just created in the previous step.
 * Set "CMake options" to `-DBUILD_TESTING=ON`
