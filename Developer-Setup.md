@@ -29,5 +29,5 @@ In the "CMake" menu add a profile or edit the default one.
 If you confirm your action and look in `code/library/` you should now see a folder like `cmake-build-debug-docker-reprojection`. 
 
 > [!IMPORTANT]
-> For ROS1 and ROS2 data the `sensor_name` must match the image topic being calibrated exactly.
+> Select "Release" for the "Build type" by default. It is the fastest profile but does not include debug symbols. If you are using the debugger set the build type to "Debug".
 
