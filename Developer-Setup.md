@@ -17,7 +17,7 @@ That should be all you need to do. The "CMake" and "Debugger" fields should auto
 
 ### Project Root
 
-In the CLion file explorer navigate to `code/library/` and right click on the `CMakeLists.txt` there. Select "Load CMake Project". It should load and create a folder `cmake-build-debug` in the `code/library/` folder. This build folder will not be used by the Docker toolchain we setup in the next step, and can be deleted.
+In the CLion file explorer navigate to `code/library/` and right click on the `CMakeLists.txt`. Select "Load CMake Project". It should load and create a folder `cmake-build-debug` in the `code/library/` folder. This build folder will not be used by the Docker toolchain setup in the next step, and can be deleted.
 
 ### CMake Profile
 
@@ -25,3 +25,9 @@ In the "CMake" menu add a profile or edit the default one.
 
 * Set "Toolchain" to the name of the toolchain you just created in the previous step.
 * Set "CMake options" to `-DBUILD_TESTING=ON`
+
+If you confirm your action and look in `code/library/` you should now see a folder like `cmake-build-debug-docker-reprojection`. 
+
+> [!IMPORTANT]
+> For ROS1 and ROS2 data the `sensor_name` must match the image topic being calibrated exactly.
+
