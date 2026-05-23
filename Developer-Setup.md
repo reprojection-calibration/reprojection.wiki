@@ -1,3 +1,8 @@
 ## TLDR;
 
 I developed all C++ code using CLion's [Docker toolchain](https://www.jetbrains.com/help/clion/clion-toolchains-in-docker.html).
+
+## Setup
+
+Build the development image for the core C++ library run `./building/local/build_image.sh`. Then follow the CLion Docker toolchain instructions. Once the image is built, in the "Image" drop-down select `reprojection:development`. In "Container Settings" enter `-e DISPLAY=:0.0 --entrypoint= -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev --privileged --rm`, the mounted volumes and `DISPLAY` setting enable the toolchain to open graphical displays (adopted from [this Medium article](https://medium.com/@steffen.stautmeister/how-to-build-and-run-opencv-and-pytorch-c-with-cuda-support-in-docker-in-clion-6f485155deb8)).
+
