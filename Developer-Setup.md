@@ -15,6 +15,10 @@ Follow the CLion [Docker toolchain](https://www.jetbrains.com/help/clion/clion-t
 
 That should be all you need to do. The "CMake" and "Debugger" fields should autofill and display little green check marks after selecting the development image. 
 
+### Project Root
+
+In the CLion file explorer navigate to `code/library/` and right click on the `CMakeLists.txt` there. Select "Load CMake Project". It should load and create a folder `cmake-build-debug` in the `code/library/` folder. This build folder will not be used by the Docker toolchain we setup in the next step, and can be deleted.
+
 ### CMake Profile
 
 In the "CMake" menu add a profile or edit the default one. 
