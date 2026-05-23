@@ -30,4 +30,3 @@ If you confirm your action and look in `code/library/` you should now see a fold
 
 > [!IMPORTANT]
 > Select "Release" for the "Build type" by default. It is the fastest profile but does not include debug symbols. If you are using the debugger set the build type to "Debug".
-
